@@ -15,8 +15,8 @@ export default function TopActions() {
       </div>
 
       <div className="hidden md:flex gap-3">
-        <Button leftIcon={<LuUpload size={18} />}>Upload</Button>
-        <Button leftIcon={<LuPlay size={18} />}>Study Games</Button>
+        <Button variant="solid" leftIcon={<LuUpload size={18} />}>Upload</Button>
+        <Button variant="solid" leftIcon={<LuPlay size={18} />}>Study Games</Button>
         <Button variant="solid" leftIcon={<LuPlus size={18} />}>
           New Class
         </Button>

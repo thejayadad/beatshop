@@ -6,7 +6,7 @@ const MOCK: ClassItem[] = [
   {
     id: 'c1',
     title: 'First Class',
-    owner: 'Into MAth',
+    owner: 'Into Math',
     stacks: 2,
     docs: 1,
     rating: 3,

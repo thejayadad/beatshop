@@ -40,6 +40,7 @@ export type ClassItem = {
 - React icons
 -  - npm i react-icons
 
+- update the favicon
 
 
 
